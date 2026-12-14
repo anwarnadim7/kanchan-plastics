@@ -75,9 +75,9 @@ section.white{background:#fff}
 .cat-card .bd{padding:18px;display:flex;flex-direction:column;gap:6px;flex:1}
 .cat-card h3{font-size:19px;margin:0}
 .cat-card p{color:var(--muted);font-size:14px;margin:0;flex:1;line-height:1.55}
-.cat-meta{display:flex;justify-content:space-between;align-items:center;margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
-.pill{color:var(--muted);font-size:12.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
-.cat-link{font-weight:700;color:var(--red);font-size:14.5px}.cat-link:hover{color:var(--red-dark)}
+.cat-meta{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+.pill{white-space:nowrap;color:var(--muted);font-size:12.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.cat-link{white-space:nowrap;font-weight:700;color:var(--red);font-size:14.5px}.cat-link:hover{color:var(--red-dark)}
 .cat-cta{background:var(--navy);border-color:var(--navy);color:#fff;justify-content:center}
 .cat-cta .bd{justify-content:center;gap:10px;padding:26px}
 .cat-cta h3{color:#fff;font-size:22px}
@@ -228,6 +228,7 @@ footer a:hover{color:#fff}
   .cat-grid,.prod-grid{grid-template-columns:repeat(2,1fr);gap:12px}
   .cat-card .bd,.prod .bd{padding:13px}
   .cat-card h3{font-size:16px}.prod h3{font-size:15px}
+  .cat-meta{flex-direction:column;align-items:flex-start;gap:7px}
   .prod .row{flex-direction:column;align-items:stretch;gap:4px}
   .details-link{text-align:center}
   .why-grid{grid-template-columns:1fr}
